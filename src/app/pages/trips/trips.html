@@ -1,0 +1,31 @@
+<h1 class="title">Available Trips</h1>
+
+<div class="search-box">
+
+  <input
+    type="text"
+    placeholder="Search Destination"
+    [(ngModel)]="searchText">
+
+<button (click)="viewDetails(trip.id)">
+View Details
+</button>
+</div>
+
+<div class="trip-container">
+
+@for(trip of filteredTrips; track trip.id){
+
+<div class="trip-card">
+
+  <h2>{{trip.place}}</h2>
+
+  <p>{{trip.duration}}</p>
+
+  <p>₹{{trip.price}}</p>
+
+</div>
+
+}
+
+</div>

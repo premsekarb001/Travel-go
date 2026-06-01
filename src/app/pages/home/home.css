@@ -1,0 +1,63 @@
+.hero{
+  height:500px;
+  background:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.hero-content{
+  text-align:center;
+  color:white;
+}
+
+.hero-content h1{
+  font-size:50px;
+}
+
+.hero-content p{
+  font-size:20px;
+}
+
+.hero-content button{
+  padding:12px 25px;
+  border:none;
+  background:#ff9800;
+  color:white;
+  cursor:pointer;
+}
+
+.popular-destinations{
+  padding:50px;
+}
+
+.popular-destinations h2{
+  text-align:center;
+}
+
+.destination-container{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+}
+
+.destination-card{
+  width:300px;
+  border:1px solid #ddd;
+  border-radius:10px;
+  overflow:hidden;
+}
+
+.destination-card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.destination-card h3,
+.destination-card p{
+  padding:10px;
+}

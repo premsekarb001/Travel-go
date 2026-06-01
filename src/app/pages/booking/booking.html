@@ -1,0 +1,19 @@
+<h1>Trip Booking</h1>
+
+<input
+type="text"
+placeholder="Enter Name"
+[(ngModel)]="customerName">
+
+<br><br>
+
+<input
+type="date"
+[(ngModel)]="travelDate">
+
+<br><br>
+
+<button
+(click)="bookTrip()">
+Confirm Booking
+</button>
