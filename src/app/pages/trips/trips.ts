@@ -1,7 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { TripService } from '../../services/trip';
 import { Router } from '@angular/router';
+import { TripService } from '../../services/trip';
 
 @Component({
   selector: 'app-trips',
@@ -16,9 +16,9 @@ export class Trips implements OnInit {
   searchText = '';
 
   constructor(
-  private tripService: TripService,
-  private router: Router
-) {}
+    private tripService: TripService,
+    private router: Router
+  ) {}
 
   ngOnInit() {
     this.trips = this.tripService.getTrips();
@@ -27,17 +27,13 @@ export class Trips implements OnInit {
 
   searchTrips() {
     this.filteredTrips = this.trips.filter(trip =>
-      trip.place
-        .toLowerCase()
-        .includes(this.searchText.toLowerCase())
+      trip.place.toLowerCase().includes(
+        this.searchText.toLowerCase()
+      )
     );
   }
 
-}
-viewDetails(id:number){
-
-  this.router.navigate(
-    ['/trip', id]
-  );
-
+  viewDetails(id: number) {
+    this.router.navigate(['/trip', id]);
+  }
 }

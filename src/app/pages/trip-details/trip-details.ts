@@ -18,13 +18,10 @@ export class TripDetails implements OnInit {
   ) {}
 
   ngOnInit() {
+    const id = Number(
+      this.route.snapshot.paramMap.get('id')
+    );
 
-    const id =
-      Number(this.route.snapshot.paramMap.get('id'));
-
-    this.trip =
-      this.tripService.getTripById(id);
-
+    this.trip = this.tripService.getTripById(id);
   }
-
 }
